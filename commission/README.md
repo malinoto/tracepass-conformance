@@ -20,7 +20,7 @@ as one merged document:
 
 They are written by TracePass's own transform from passport data to the Commission's
 model, the same code that serves live passports, and exported here whenever that code
-changes. Values are invented; identifiers use GS1's example range and `example.com`.
+changes. The products, companies and values in them are invented.
 
 The daily run also fetches the two public demo passports, [EV](https://id.tracepass.eu/01/99999999999997/21/6B27A0000001)
 and [LMT](https://id.tracepass.eu/01/99999999999997/21/6B27A0000002), as JSON, exactly

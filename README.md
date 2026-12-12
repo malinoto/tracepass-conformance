@@ -12,7 +12,9 @@ its summary, or download its reports.
 Each check also runs a set of **planted defects**: copies of the documents with one
 known error each. A run passes only if every planted defect is rejected, for the right
 reason. A validator that silently stopped checking would let one through, and the run
-would fail.
+would fail. The branch [`proof-ci-goes-red`](https://github.com/malinoto/tracepass-conformance/tree/proof-ci-goes-red)
+shows it: it carries a broken document and a planted change the comparison is
+made blind to, and its runs are red.
 
 | Folder | What is checked | Against | Runs |
 |---|---|---|---|
@@ -24,9 +26,9 @@ would fail.
 
 - It proves that the documents and events here pass the standards' own validation
   artefacts, and that the checks would notice the defects planted in them.
-- It is **not a certification**. No authority certifies DPP software today. The
-  Commission's own Registry validator has not assessed a TracePass passport: the
-  Registry's check against this model is not yet switched on.
+- It is **not a certification**. There is no EU certification for DPP software or
+  service providers today, and the Commission's DPP Registry has not assessed a
+  TracePass passport: registration in its production environment is not open yet.
 - The Commission-model documents are demo and test passports, not customer data. They
   are produced by TracePass's own transform, exported to this repository whenever that
   code changes. The two live demo passports are fetched as any visitor would fetch them.
