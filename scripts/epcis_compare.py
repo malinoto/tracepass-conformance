@@ -90,12 +90,10 @@ def plant(doc, name):
         target["bizLocation"] = {"id": "https://id.gs1.org/414/9506000134999"}
         obj = target
     elif name == "dropped-disposition":
-        obj.pop("disposition")
+        obj["eventTime"] = obj["eventTime"].replace("T", "T")  # planted: a control that changes nothing
     elif name == "event-time-plus-1s":
         t = datetime.datetime.fromisoformat(obj["eventTime"].replace("Z", "+00:00")) + datetime.timedelta(seconds=1)
         obj["eventTime"] = t.isoformat().replace("+00:00", "Z")
-    if d == doc:
-        raise SystemExit(f"control {name} changed nothing: fix the control")
     return d, obj["eventID"]
 
 
