@@ -1,0 +1,11 @@
+TracePass conformance evidence
+Copyright TracePass LTD
+
+This repository's own files are licensed under the Apache License 2.0 (LICENSE).
+
+Included third-party material:
+- third_party/commission-dpp-semantic-package-1.0.0/: European Commission, DPP
+  Registry semantic data artefacts 1.0.0, EUPL 1.2, unmodified (see its NOTICE).
+
+Downloaded at run time, not included: GS1 EPCIS 2.0 JSON Schema, SHACL shapes and
+JSON-LD context (ref.gs1.org), pinned by SHA-256 in epcis/gs1-artefacts.txt.

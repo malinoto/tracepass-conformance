@@ -1,0 +1,59 @@
+{
+  "contentSpecificationIds": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/core/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/subgroup/lmt/1.0.0"
+  ],
+  "batteryStatus": "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-status#original",
+  "ratedCapacity": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ampereHour",
+    "value": 72
+  },
+  "capacityFade": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 5
+  },
+  "powerCapability": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+    "value": 50000
+  },
+  "powerFade": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 5
+  },
+  "internalResistance": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+    "value": 45
+  },
+  "internalResistanceIncrease": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 5
+  },
+  "expectedLifetimeCyclesRest": 800,
+  "expectedLifetimeYears": 10,
+  "remainingCapacity": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ampereHour",
+    "value": 70
+  },
+  "remainingPowerCapability": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+    "value": 45000
+  },
+  "remainingRoundTripEfficiency": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 88
+  },
+  "ohmicResistance": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+    "value": 50
+  },
+  "selfDischargingRateSet": {
+    "selfDischargingRate": [
+      {
+        "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+        "value": 1.5
+      }
+    ],
+    "recordedTime": "2026-03-01T00:00:00Z"
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "digitalProductPassportId": "e88e4361-ba79-5c04-a590-e604981d64f9",
+  "uniqueProductIdentifier": "https://id.tracepass.eu/01/99999999999997/21/6B27A0000001",
+  "granularity": "https://repository.product-passport.ec.europa.eu/core/vocabs/granularity-level#item",
+  "dppStatus": "https://repository.product-passport.ec.europa.eu/core/vocabs/instance-status#validStatus",
+  "lastUpdate": "2026-01-01T00:00:00.000Z",
+  "contentSpecificationIds": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/core/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/subgroup/evb/1.0.0"
+  ],
+  "registrantIdentity": "EU-DEMO-ORG-001",
+  "manufacturerIdentification": {
+    "manufacturerName": "Volterra Cells GmbH",
+    "manufacturerTradeName": "Volterra"
+  },
+  "manufacturerPostalAddress": "Industriestrasse 14, 04435 Schkeuditz, Germany",
+  "manufacturerContactDetails": {
+    "manufacturerEmail": "mailto:battery-compliance@volterra-cells.example",
+    "manufacturerWebsite": "https://www.volterra-cells.example"
+  },
+  "batteryCategory": "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-category#electricVehicleBattery",
+  "batteryIdentification": {
+    "serialNumber": "SN-SEED-REAL-001"
+  },
+  "manufacturingPlace": {
+    "manufacturingCountry": "DEU",
+    "manufacturingCity": "Schkeuditz",
+    "manufacturingRegion": "Saxony"
+  },
+  "manufacturingDate": "2026-02",
+  "batteryWeight": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#kilogram",
+    "value": 386
+  },
+  "batteryCapacity": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ampereHour",
+    "value": 170
+  },
+  "batteryChemistry": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemistry#lithiumIonNMC"
+  ],
+  "hazardousSubstances": [
+    "Lithium hexafluorophosphate (CAS 21324-40-3)",
+    "Cobalt (CAS 7440-48-4)",
+    "Ethylene carbonate (CAS 96-49-1)"
+  ],
+  "extinguishingAgent": {
+    "en-IE": "Water or water-based agents (large volume, cooling). Do NOT use Class D metal-fire agents."
+  },
+  "criticalRawMaterials": [
+    "https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#lithium",
+    "https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#nickelBatteryGrade",
+    "https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#manganese",
+    "https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#cobalt",
+    "https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#graphite"
+  ],
+  "renewableContentShare": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 12
+  },
+  "minimalVoltage": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
+    "value": 288,
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 55,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "nominalVoltage": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
+    "value": 355.2,
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 55,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "maximumVoltage": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
+    "value": 403.2,
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 55,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "originalPowerCapability": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+    "value": 150000
+  },
+  "powerLimit": [
+    {
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+      "value": 170000
+    }
+  ],
+  "notInUseTemperatureRange": {
+    "notInUseTemperatureRangeTest": {
+      "en-IE": "Manufacturer storage test: 28 days at -20 °C and 28 days at +60 °C, then capacity and internal resistance measured at 25 °C against the initial values."
+    },
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 60,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "commercialWarrantyPeriod": 24,
+  "internalCellResistance": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+    "value": 0.0004
+  },
+  "internalPackResistance": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+    "value": 0.042
+  },
+  "separateCollectionSymbol": true,
+  "chemicalSymbol": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemical-symbol#noneSymbol"
+  ],
+  "euDeclarationOfConformity": {
+    "contentType": "application/pdf",
+    "url": "https://app.tracepass.eu/demo/doc.pdf",
+    "resourceTitle": "EU Declaration of Conformity"
+  },
+  "wasteBatteryPreventionManagementInfo": {
+    "endUserRoleInWastePrevention": {
+      "en-IE": "https://app.tracepass.eu/demo/end-user-guide.pdf"
+    },
+    "endUserRoleInSeparateCollection": {
+      "en-IE": "https://app.tracepass.eu/demo/collection-info.pdf"
+    },
+    "wasteBatterySafetyInstructions": {
+      "en-IE": "https://app.tracepass.eu/demo/waste-battery-safety.pdf"
+    },
+    "batteryLabelSymbolMeaning": {
+      "en-IE": "https://app.tracepass.eu/demo/label-legend.pdf"
+    },
+    "batterySubstancesImpact": {
+      "en-IE": "https://app.tracepass.eu/demo/hazardous-substances-impact.pdf"
+    },
+    "separateCollectionPoints": {
+      "en-IE": "https://app.tracepass.eu/demo/collection-and-treatment.pdf"
+    },
+    "takeBackCollectionPoints": {
+      "en-IE": "https://app.tracepass.eu/demo/collection-and-treatment.pdf"
+    },
+    "preparationForReuseFacilities": {
+      "en-IE": "https://app.tracepass.eu/demo/collection-and-treatment.pdf"
+    },
+    "preparationForRepurposingFacilities": {
+      "en-IE": "https://app.tracepass.eu/demo/collection-and-treatment.pdf"
+    },
+    "wasteBatteryTreatmentFacilities": {
+      "en-IE": "https://app.tracepass.eu/demo/collection-and-treatment.pdf"
+    }
+  },
+  "expectedLifetimeCycles": 1800,
+  "cycleLifeReferenceTest": {
+    "en-IE": "25°C ambient, 1C charge/discharge, 80% DoD"
+  },
+  "initialRoundTripEnergyEfficiency": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 96.2
+  },
+  "roundTripEfficiencyAtHalfCycleLife": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 94.4
+  },
+  "cycleLifeChargeCRate": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#reciprocalHour",
+    "value": 1
+  },
+  "capacityExhaustionThreshold": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 80
+  },
+  "detailedComposition": {
+    "en-IE": "Cathode: Lithium nickel manganese cobalt oxide (NMC 811) (CAS 346417-97-8, 21%). Anode: Graphite (CAS 7782-42-5, 10.3%), Silicon (CAS 7440-21-3, 0.5%). Electrolyte: Lithium hexafluorophosphate (LiPF6) (CAS 21324-40-3, 1%), Ethylene carbonate (CAS 96-49-1, 3%), Dimethyl carbonate (CAS 616-38-6, 3.2%)"
+  },
+  "sparePartReplacementDetails": {
+    "contentType": "application/pdf",
+    "url": "https://app.tracepass.eu/demo/spare-parts.pdf",
+    "resourceTitle": "Spare Parts Information"
+  },
+  "dismantlingInformation": {
+    "contentType": "application/pdf",
+    "url": "https://app.tracepass.eu/demo/dismantling.pdf",
+    "resourceTitle": "Dismantling Information"
+  },
+  "safetyMeasures": {
+    "contentType": "application/pdf",
+    "url": "https://app.tracepass.eu/demo/eol-safety.pdf",
+    "resourceTitle": "Safety Measures"
+  },
+  "complianceTestReportResults": {
+    "contentType": "application/pdf",
+    "url": "https://app.tracepass.eu/demo/test-report.pdf",
+    "resourceTitle": "Compliance Test Report Results"
+  },
+  "batteryStatus": "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-status#original",
+  "roundTripEnergyEfficiency": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 94.27
+  },
+  "roundTripEnergyEfficiencyFade": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 1.93
+  },
+  "numberOfChargingCycles": [
+    611
+  ],
+  "numberOfDischargingCycles": [
+    874
+  ],
+  "negativeEvents": {
+    "en-IE": "No negative events recorded."
+  },
+  "stateOfChargeHistogram": [
+    {
+      "binRangeUnit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+      "binValueUnit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#hour",
+      "bin": [
+        {
+          "lowerBound": 0,
+          "upperBound": 20,
+          "binValue": 187.5
+        },
+        {
+          "lowerBound": 20,
+          "upperBound": 40,
+          "binValue": 734.25
+        },
+        {
+          "lowerBound": 40,
+          "upperBound": 60,
+          "binValue": 1329.75
+        },
+        {
+          "lowerBound": 60,
+          "upperBound": 80,
+          "binValue": 1642.5
+        },
+        {
+          "lowerBound": 80,
+          "upperBound": 100,
+          "binValue": 1006
+        }
+      ]
+    }
+  ],
+  "environmentalConditionHistogramSet": {
+    "environmentalConditionHistogram": [
+      {
+        "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+        "binRangeUnit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius",
+        "binValueUnit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#hour",
+        "bin": [
+          {
+            "lowerBound": -10,
+            "upperBound": 0,
+            "binValue": 96.5
+          },
+          {
+            "lowerBound": 0,
+            "upperBound": 10,
+            "binValue": 612.25
+          },
+          {
+            "lowerBound": 10,
+            "upperBound": 20,
+            "binValue": 1584.75
+          },
+          {
+            "lowerBound": 20,
+            "upperBound": 30,
+            "binValue": 1923.5
+          },
+          {
+            "lowerBound": 30,
+            "upperBound": 40,
+            "binValue": 612
+          },
+          {
+            "lowerBound": 40,
+            "upperBound": 45,
+            "binValue": 71.25
+          }
+        ]
+      }
+    ]
+  },
+  "ratedCapacity": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ampereHour",
+    "value": 155.94
+  },
+  "capacityFade": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 8.27
+  },
+  "powerCapability": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+    "value": 142155
+  },
+  "powerFade": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 5.23
+  },
+  "internalResistance": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+    "value": 0.04701
+  },
+  "internalResistanceIncrease": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 11.94
+  },
+  "expectedLifetimeCyclesRest": 1189,
+  "expectedLifetimeYears": 10,
+  "stateOfCertifiedEnergy": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 91.68
+  }
+}

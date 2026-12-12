@@ -1,0 +1,70 @@
+name: EPCIS 2.0
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "37 5 * * *"  # daily: picks up a new @tracepass/dpp-epcis release within a day
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - name: Start OpenEPCIS
+        run: docker compose -f epcis/openepcis/docker-compose.yml up -d
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: npm ci
+      - name: Test the latest published @tracepass/dpp-epcis
+        run: npm install --no-save @tracepass/dpp-epcis@latest
+      - run: pip install -r requirements.txt
+      - name: GS1 JSON Schema and SHACL shapes, planted defects, round trip through OpenEPCIS
+        run: bash scripts/run-epcis.sh
+        env:
+          PYTHON: python
+          OPENEPCIS_URL: http://127.0.0.1:8080
+          REQUIRE_ROUNDTRIP: "1"
+      - name: Summary
+        if: always()
+        run: python -I scripts/summary.py build/reports >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: epcis-reports
+          path: |
+            build/reports/
+            build/epcis/
+          retention-days: 90
+      - name: OpenEPCIS logs
+        if: failure()
+        run: docker compose -f epcis/openepcis/docker-compose.yml logs --tail 200 rest-api
+
+  report-failure:
+    needs: validate
+    if: failure() && github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Open an issue for the failed daily run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -z "$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search 'in:title "Daily EPCIS check failed"' --json number -q '.[].number')" ]; then
+            gh issue create -R "$GITHUB_REPOSITORY" --title "Daily EPCIS check failed" --body "The scheduled run failed: $RUN"
+          else
+            echo "an issue is already open"
+          fi

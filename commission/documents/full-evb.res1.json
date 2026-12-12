@@ -1,0 +1,25 @@
+{
+  "contentSpecificationIds": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/core/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/subgroup/evb/1.0.0"
+  ],
+  "detailedComposition": {
+    "en-IE": "Cathode: LiFePO4 (CAS 15365-14-7, 60%). Anode: graphite (CAS 7782-42-5, 25%). Electrolyte: LiPF6 in organic carbonates (15%)"
+  },
+  "sparePartReplacementDetails": {
+    "contentType": "application/pdf",
+    "url": "https://example.com/docs/spare-parts.pdf",
+    "resourceTitle": "Spare Parts Information"
+  },
+  "dismantlingInformation": {
+    "contentType": "application/pdf",
+    "url": "https://example.com/docs/dismantling.pdf",
+    "resourceTitle": "Dismantling Information"
+  },
+  "safetyMeasures": {
+    "contentType": "application/pdf",
+    "url": "https://example.com/docs/safety.pdf",
+    "resourceTitle": "Safety Measures"
+  }
+}

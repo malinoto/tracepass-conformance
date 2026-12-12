@@ -1,0 +1,175 @@
+{
+  "digitalProductPassportId": "https://id.tracepass.eu/01/09506000134369/21/SN-0001",
+  "uniqueProductIdentifier": "https://id.tracepass.eu/01/09506000134369/21/SN-0001",
+  "granularity": "https://repository.product-passport.ec.europa.eu/core/vocabs/granularity-level#item",
+  "dppStatus": "https://repository.product-passport.ec.europa.eu/core/vocabs/instance-status#validStatus",
+  "lastUpdate": "2026-03-01T00:00:00.000Z",
+  "contentSpecificationIds": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/core/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/subgroup/ind/1.0.0"
+  ],
+  "registrantIdentity": "EU-DEMO-ORG-001",
+  "manufacturerIdentification": {
+    "manufacturerName": "Iberia Battery Systems S.L."
+  },
+  "manufacturerPostalAddress": "Calle de Alcalá 100, 28009 Madrid, Spain",
+  "manufacturerContactDetails": {
+    "manufacturerEmail": "mailto:info@example.com",
+    "manufacturerWebsite": "https://www.example.com"
+  },
+  "batteryCategory": "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-category#industrialBattery",
+  "batteryIdentification": {
+    "serialNumber": "SN-0001"
+  },
+  "manufacturingPlace": {
+    "manufacturingCountry": "ESP",
+    "manufacturingCity": "Zaragoza"
+  },
+  "manufacturingDate": "2026-03",
+  "batteryWeight": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#kilogram",
+    "value": 385.5
+  },
+  "batteryCapacity": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ampereHour",
+    "value": 75
+  },
+  "batteryChemistry": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemistry#lithiumIonNMC"
+  ],
+  "hazardousSubstances": [
+    "Lithium"
+  ],
+  "extinguishingAgent": {
+    "en-IE": "Large quantities of water"
+  },
+  "criticalRawMaterials": [
+    "https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#lithium"
+  ],
+  "renewableContentShare": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 12.5
+  },
+  "minimalVoltage": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
+    "value": 250,
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 45,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "nominalVoltage": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
+    "value": 350,
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 45,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "maximumVoltage": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
+    "value": 400,
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 45,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "originalPowerCapability": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+    "value": 50000
+  },
+  "powerLimit": [
+    {
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+      "value": 60000
+    }
+  ],
+  "notInUseTemperatureRange": {
+    "notInUseTemperatureRangeTest": {
+      "en-IE": "IEC 62660-1, storage between -20°C and 45°C"
+    },
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 45,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "commercialWarrantyPeriod": 24,
+  "internalCellResistance": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+    "value": 0.9
+  },
+  "internalPackResistance": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+    "value": 45
+  },
+  "cycleLifeDischargeCRate": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#reciprocalHour",
+    "value": 1
+  },
+  "separateCollectionSymbol": true,
+  "chemicalSymbol": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemical-symbol#noneSymbol"
+  ],
+  "euDeclarationOfConformity": {
+    "contentType": "application/pdf",
+    "url": "https://example.com/docs/eu-doc.pdf",
+    "resourceTitle": "EU Declaration of Conformity"
+  },
+  "wasteBatteryPreventionManagementInfo": {
+    "endUserRoleInWastePrevention": {
+      "en-IE": "Do not discard — follow local battery recycling rules."
+    },
+    "endUserRoleInSeparateCollection": {
+      "en-IE": "Drop off at any certified collection point."
+    },
+    "wasteBatterySafetyInstructions": {
+      "en-IE": "Store damaged batteries in a dry container."
+    },
+    "batteryLabelSymbolMeaning": {
+      "en-IE": "The crossed-out wheelie bin means separate collection."
+    },
+    "batterySubstancesImpact": {
+      "en-IE": "Improper disposal may release electrolyte into soil."
+    },
+    "separateCollectionPoints": {
+      "en-IE": "https://example.com/collection-points"
+    },
+    "takeBackCollectionPoints": {
+      "en-IE": "https://example.com/collection-points"
+    },
+    "preparationForReuseFacilities": {
+      "en-IE": "https://example.com/collection-points"
+    },
+    "preparationForRepurposingFacilities": {
+      "en-IE": "https://example.com/collection-points"
+    },
+    "wasteBatteryTreatmentFacilities": {
+      "en-IE": "https://example.com/collection-points"
+    }
+  },
+  "expectedLifetimeCycles": 800,
+  "cycleLifeReferenceTest": {
+    "en-IE": "IEC 62660-1 standard test conditions"
+  },
+  "initialRoundTripEnergyEfficiency": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 95
+  },
+  "roundTripEfficiencyAtHalfCycleLife": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 90
+  },
+  "cycleLifeChargeCRate": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#reciprocalHour",
+    "value": 0.5
+  }
+}

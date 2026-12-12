@@ -1,0 +1,25 @@
+{
+  "contentSpecificationIds": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/core/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/subgroup/evb/1.0.0"
+  ],
+  "detailedComposition": {
+    "en-IE": "Cathode: Lithium nickel manganese cobalt oxide (NMC 811) (CAS 346417-97-8, 21%). Anode: Graphite (CAS 7782-42-5, 10.3%), Silicon (CAS 7440-21-3, 0.5%). Electrolyte: Lithium hexafluorophosphate (LiPF6) (CAS 21324-40-3, 1%), Ethylene carbonate (CAS 96-49-1, 3%), Dimethyl carbonate (CAS 616-38-6, 3.2%)"
+  },
+  "sparePartReplacementDetails": {
+    "contentType": "application/pdf",
+    "url": "https://app.tracepass.eu/demo/spare-parts.pdf",
+    "resourceTitle": "Spare Parts Information"
+  },
+  "dismantlingInformation": {
+    "contentType": "application/pdf",
+    "url": "https://app.tracepass.eu/demo/dismantling.pdf",
+    "resourceTitle": "Dismantling Information"
+  },
+  "safetyMeasures": {
+    "contentType": "application/pdf",
+    "url": "https://app.tracepass.eu/demo/eol-safety.pdf",
+    "resourceTitle": "Safety Measures"
+  }
+}

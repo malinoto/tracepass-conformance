@@ -1,0 +1,72 @@
+# OpenEPCIS Community Edition, the independent EPCIS 2.0 repository the round trip
+# captures into and queries back from. Adapted from the upstream setup at
+# https://github.com/openepcis/epcis-repository-ce/tree/master/docker:
+# single-node OpenSearch with security off (a throwaway test stack, never exposed),
+# Kafka in KRaft mode, the topic setup as a one-shot service, and the REST API image
+# pinned by digest (0.9.6). Ephemeral: nothing is kept between runs.
+#
+#   docker compose -f epcis/openepcis/docker-compose.yml up -d
+#   OPENEPCIS_URL=http://localhost:8080 bash scripts/run-epcis.sh
+#   docker compose -f epcis/openepcis/docker-compose.yml down -v
+
+services:
+  opensearch:
+    image: opensearchproject/opensearch:2.19.2
+    environment:
+      - discovery.type=single-node
+      - "OPENSEARCH_JAVA_OPTS=-Xms512m -Xmx512m"
+      - DISABLE_INSTALL_DEMO_CONFIG=true
+      - DISABLE_SECURITY_PLUGIN=true
+    ulimits:
+      memlock: { soft: -1, hard: -1 }
+      nofile: { soft: 65536, hard: 65536 }
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:9200/_cluster/health || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+
+  kafka:
+    image: bitnamilegacy/kafka:3.8
+    environment:
+      - ALLOW_PLAINTEXT_LISTENER=yes
+      - KAFKA_CFG_PROCESS_ROLES=broker,controller
+      - KAFKA_CFG_NODE_ID=1
+      - KAFKA_CFG_CONTROLLER_QUORUM_VOTERS=1@kafka:9093
+      - KAFKA_CFG_LISTENERS=PLAINTEXT://:9092,CONTROLLER://:9093
+      - KAFKA_CFG_ADVERTISED_LISTENERS=PLAINTEXT://kafka:9092
+      - KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP=PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT
+      - KAFKA_CFG_CONTROLLER_LISTENER_NAMES=CONTROLLER
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/bitnami/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server localhost:9092 >/dev/null 2>&1"]
+      interval: 5s
+      timeout: 10s
+      retries: 60
+
+  # The topics the REST API expects, created once (upstream's docker-compose.kafka-setup.yml).
+  kafka-setup:
+    image: bitnamilegacy/kafka:3.8
+    depends_on:
+      kafka: { condition: service_healthy }
+    restart: "no"
+    command:
+      - bash
+      - -c
+      - >-
+        unset JMX_PORT;
+        for topic in capture-document-event capture-document-event-count capture-documents capture-documents-agg epcis-event-captured epcis-event-persisted epcis-event-validated epcis-event-validated-failure epcis-event-validated-success streaming-subscription event-saved;
+        do /opt/bitnami/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --create --if-not-exists --partitions 1 --replication-factor 1 --topic "$$topic" || exit 1;
+        done
+
+  rest-api:
+    image: ghcr.io/openepcis/openepcis-quarkus-rest-api-ce@sha256:18382dec279f42dffb90a7491882e9e36da6cc5d70158d1f52e2e85bd5b2bc1e
+    depends_on:
+      opensearch: { condition: service_healthy }
+      kafka-setup: { condition: service_completed_successfully }
+    environment:
+      - QUARKUS_OPENSEARCH_HOSTS=opensearch:9200
+      - KAFKA_BOOTSTRAP_SERVERS=kafka:9092
+      - STORAGE_LOCAL_PATH=/tmp/openepcis
+      - JAVA_TOOL_OPTIONS=-Xmx896m
+    ports:
+      - "127.0.0.1:${OPENEPCIS_PORT:-8080}:8080"

@@ -1,0 +1,17 @@
+{
+  "name": "tracepass-conformance",
+  "private": true,
+  "description": "Reproducible conformance checks of TracePass output against the European Commission's DPP data model and GS1 EPCIS 2.0.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "commission": "bash scripts/run-commission.sh",
+    "epcis": "bash scripts/run-epcis.sh"
+  },
+  "dependencies": {
+    "@tracepass/dpp-epcis": "latest",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1"
+  }
+}

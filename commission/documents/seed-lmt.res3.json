@@ -1,0 +1,150 @@
+{
+  "contentSpecificationIds": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/core/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/subgroup/lmt/1.0.0"
+  ],
+  "batteryStatus": "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-status#original",
+  "roundTripEnergyEfficiency": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 93.07
+  },
+  "roundTripEnergyEfficiencyFade": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 2.43
+  },
+  "numberOfChargingCycles": [
+    619
+  ],
+  "numberOfDischargingCycles": [
+    902
+  ],
+  "negativeEvents": {
+    "en-IE": "No negative events recorded."
+  },
+  "stateOfChargeHistogram": [
+    {
+      "binRangeUnit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+      "binValueUnit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#hour",
+      "bin": [
+        {
+          "lowerBound": 0,
+          "upperBound": 20,
+          "binValue": 187.5
+        },
+        {
+          "lowerBound": 20,
+          "upperBound": 40,
+          "binValue": 734.25
+        },
+        {
+          "lowerBound": 40,
+          "upperBound": 60,
+          "binValue": 1329.75
+        },
+        {
+          "lowerBound": 60,
+          "upperBound": 80,
+          "binValue": 1642.5
+        },
+        {
+          "lowerBound": 80,
+          "upperBound": 100,
+          "binValue": 1006
+        }
+      ]
+    }
+  ],
+  "environmentalConditionHistogramSet": {
+    "environmentalConditionHistogram": [
+      {
+        "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+        "binRangeUnit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius",
+        "binValueUnit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#hour",
+        "bin": [
+          {
+            "lowerBound": -10,
+            "upperBound": 0,
+            "binValue": 96.5
+          },
+          {
+            "lowerBound": 0,
+            "upperBound": 10,
+            "binValue": 612.25
+          },
+          {
+            "lowerBound": 10,
+            "upperBound": 20,
+            "binValue": 1584.75
+          },
+          {
+            "lowerBound": 20,
+            "upperBound": 30,
+            "binValue": 1923.5
+          },
+          {
+            "lowerBound": 30,
+            "upperBound": 40,
+            "binValue": 612
+          },
+          {
+            "lowerBound": 40,
+            "upperBound": 45,
+            "binValue": 71.25
+          }
+        ]
+      }
+    ]
+  },
+  "ratedCapacity": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ampereHour",
+    "value": 12.932
+  },
+  "capacityFade": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 7.63
+  },
+  "powerCapability": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+    "value": 844.47
+  },
+  "powerFade": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 6.17
+  },
+  "internalResistance": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+    "value": 0.09704
+  },
+  "internalResistanceIncrease": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 14.17
+  },
+  "expectedLifetimeCyclesRest": 381,
+  "expectedLifetimeYears": 6,
+  "remainingCapacity": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ampereHour",
+    "value": 12.932
+  },
+  "remainingPowerCapability": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+    "value": 844.47
+  },
+  "remainingRoundTripEfficiency": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 93.07
+  },
+  "ohmicResistance": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+    "value": 0.09704
+  },
+  "selfDischargingRateSet": {
+    "selfDischargingRate": [
+      {
+        "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+        "value": 2.73
+      }
+    ],
+    "recordedTime": "2026-10-15T00:00:00Z"
+  }
+}

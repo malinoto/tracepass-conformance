@@ -1,0 +1,8 @@
+# GS1's EPCIS 2.0 artefacts the checks use. They are GS1's files, not redistributed
+# here: scripts/fetch-gs1.sh downloads each from ref.gs1.org and refuses one whose
+# SHA-256 differs from the line below. When GS1 publishes a new version, update the
+# hash here in a reviewed change.
+# sha256  file  url
+0f46ff694efffd8d8ce840a33dfde84228add11b516b8b258f3200740ae210af  epcis-json-schema.json  https://ref.gs1.org/standards/epcis/2.0.1/epcis-json-schema.json
+7db2547a7a55e7d6e6f19c0ad472d1f0987ef19f3d04a43b195bca55c0cc7f42  epcis-shacl.ttl  https://ref.gs1.org/standards/epcis/2.0.0/epcis-shacl.ttl
+e532647e8eb371379b8b0e8602d8981c8566bc60f7351f22c76a5bc865962008  epcis-context.jsonld  https://ref.gs1.org/standards/epcis/2.0.0/epcis-context.jsonld

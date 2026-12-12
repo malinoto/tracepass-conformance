@@ -1,0 +1,15 @@
+European Commission, Digital Product Passport — Resources & documentation page,
+section "DPP Registry technical guidelines":
+https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en
+
+Artefact:  "DPP Registry – Semantic Data Artifacts" (ZIP)
+Published: 2026-10-30
+Download:  https://single-market-economy.ec.europa.eu/document/download/5fad8a3a-9c18-486d-be02-01eb540e91e8_en?filename=DPP%20Registry%20%E2%80%93%20Semantic%20Data%20Artifacts.zip
+Size:      101789 bytes
+SHA-256:   46b753cdcdf11d3dba9d045c2c8410eabe41125c741e5240499c0ca0fccd2ddd
+License:   EUPL 1.2
+
+Included:  the whole ZIP, unmodified: core 1.0.0 and product/batteries 1.0.0 with the
+           evb, lmt and ind subgroups (contexts, JSON Schemas, SHACL shapes, SKOS
+           vocabularies and the Commission's test documents).
+           CHECKSUMS.sha256 lists every file's SHA-256; CI checks them on every run.
